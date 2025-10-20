@@ -516,8 +516,8 @@ class Tabular(object):
                 self._writerow(row)
 
     def _move_to_firstrow(self):
-        ntimes = len(self._rows) + (self._style["header_"] is not None)
-        self.term.stream.write(self.term.move_up * ntimes)
+        """TODO: Implement this function"""
+        pass
 
     @contextmanager
     def _moveback(self, n):
