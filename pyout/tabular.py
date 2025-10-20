@@ -36,9 +36,9 @@ class TermProcessors(StyleProcessors):
 
         Returns
         -------
-        An output-specific translation of `name` (e.g., "\x1b[1m").
+        An output-specific translation of `name` (e.g., "[1m").
         """
-        return str(getattr(self.term, name))
+        return getattr(self.term, name, '')
 
     def _maybe_reset(self):
         def maybe_reset_fn(_, result):
