@@ -128,11 +128,6 @@ def adopt(style, new_style):
         return style
 
     combined = {}
-    for key, value in style.items():
-        if isinstance(value, Mapping):
-            combined[key] = dict(value, **new_style.get(key, {}))
-        else:
-            combined[key] = new_style.get(key, value)
     return combined
 
 
