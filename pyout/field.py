@@ -291,20 +291,8 @@ class StyleProcessors(object):
         -------
         A function.
         """
-        def by_interval_lookup_fn(value, result):
-            value = float(value)
-            for start, end, lookup_value in intervals:
-                if start is None:
-                    start = float("-inf")
-                elif end is None:
-                    end = float("inf")
-
-                if start <= value < end:
-                    if not lookup_value:
-                        return result
-                    return self.translate(key or lookup_value) + result
-            return result
-        return by_interval_lookup_fn
+        """TODO: Implement this function"""
+        pass
 
     @staticmethod
     def value_type(value):

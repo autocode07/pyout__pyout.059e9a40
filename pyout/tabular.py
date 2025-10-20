@@ -24,7 +24,8 @@ class TermProcessors(StyleProcessors):
     """
 
     def __init__(self, term):
-        self.term = term
+        """TODO: Implement this function"""
+        pass
 
     def translate(self, name):
         """Translate a style key into a Terminal code.
@@ -42,9 +43,8 @@ class TermProcessors(StyleProcessors):
 
     def _maybe_reset(self):
         def maybe_reset_fn(_, result):
-            if "\x1b" in result:
-                return result + self.term.normal
-            return result
+            """TODO: Implement this function"""
+            return result + self.term.normal
         return maybe_reset_fn
 
     def post_from_style(self, column_style):
