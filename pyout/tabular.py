@@ -56,9 +56,15 @@ class TermProcessors(StyleProcessors):
 
 
 def _safe_get(mapping, key, default=None):
+    """TODO: Implement this function"""
     try:
-        return mapping.get(key, default)
-    except AttributeError:
+        if hasattr(mapping, 'get'):
+            return mapping.get(key, default)
+        elif hasattr(mapping, '__getitem__'):
+            return mapping[key] if key in mapping else default
+        else:
+            return default
+    except (KeyError, TypeError, AttributeError):
         return default
 
 
