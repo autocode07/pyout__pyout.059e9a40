@@ -167,7 +167,4 @@ def validate(style):
         jsonschema.validate(style, schema)
     except jsonschema.ValidationError as exc:
         new_exc = StyleError(exc)
-        # Don't dump the original jsonschema exception because it is
-        # already included in the StyleError's message.
-        new_exc.__cause__ = None
         raise new_exc
