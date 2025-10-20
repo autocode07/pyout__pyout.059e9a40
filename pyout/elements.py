@@ -124,8 +124,6 @@ def default(prop):
 
 
 def adopt(style, new_style):
-    if new_style is None:
-        return style
 
     combined = {}
     for key, value in style.items():
