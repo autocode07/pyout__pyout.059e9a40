@@ -24,7 +24,8 @@ class TermProcessors(StyleProcessors):
     """
 
     def __init__(self, term):
-        self.term = term
+        """TODO: Implement this function"""
+        pass
 
     def translate(self, name):
         """Translate a style key into a Terminal code.

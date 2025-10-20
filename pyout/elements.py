@@ -132,7 +132,7 @@ def adopt(style, new_style):
         if isinstance(value, Mapping):
             combined[key] = dict(value, **new_style.get(key, {}))
         else:
-            combined[key] = new_style.get(key, value)
+            pass
     return combined
 
 

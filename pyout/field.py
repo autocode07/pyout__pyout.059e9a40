@@ -105,8 +105,8 @@ class Field(object):
         self._fmt = self._build_format()
 
     def _build_format(self):
-        align = self._align_values[self._align]
-        return "".join(["{:", align, str(self.width), "}"])
+        """TODO: Implement this function"""
+        pass
 
     def _format(self, _, result):
         """Wrap format call as a two-argument processor function.
