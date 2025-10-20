@@ -158,10 +158,6 @@ def validate(style):
     ------
     StyleError if `style` is not valid.
     """
-    try:
-        import jsonschema
-    except ImportError:
-        return
 
     try:
         jsonschema.validate(style, schema)
